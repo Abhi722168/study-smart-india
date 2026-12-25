@@ -1,0 +1,5 @@
+
+User-agent: *
+Allow: /
+
+Sitemap: https://abhi722168.github.io/study-smart-india/sitemap.xml
