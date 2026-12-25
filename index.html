@@ -1,0 +1,522 @@
+
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Study Smart India - Education & Career Guide</title>
+
+<meta name="description" content="Study Smart India provides educational guidance, career tips, scholarship information, college knowledge and student resources in Hindi and English.">
+
+<meta name="keywords" content="Education, Career Guidance, Scholarship, BBA, Study Smart India">
+
+<meta name="author" content="Study Smart India">
+
+<meta name="robots" content="index, follow">
+
+<meta name="theme-color" content="#123c69">
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f7fb;
+  color: #222;
+  line-height: 1.7;
+}
+
+header {
+  background: linear-gradient(135deg, #123c69, #1d70a2);
+  color: white;
+  padding: 25px 15px;
+  text-align: center;
+}
+
+header h1 {
+  font-size: 30px;
+}
+
+header p {
+  font-size: 15px;
+  margin-top: 5px;
+}
+
+nav {
+  background: #082b49;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  padding: 10px;
+  gap: 8px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  padding: 8px 12px;
+  border-radius: 5px;
+  font-size: 14px;
+}
+
+nav a:hover {
+  background: #1d70a2;
+}
+
+.hero {
+  background: white;
+  padding: 35px 20px;
+  text-align: center;
+}
+
+.hero h2 {
+  color: #123c69;
+  font-size: 27px;
+}
+
+.hero p {
+  max-width: 700px;
+  margin: 12px auto;
+}
+
+.search-box {
+  max-width: 500px;
+  margin: 20px auto 0;
+  display: flex;
+}
+
+.search-box input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 16px;
+}
+
+.container {
+  max-width: 1050px;
+  margin: auto;
+  padding: 25px 15px;
+}
+
+.section-title {
+  color: #123c69;
+  font-size: 24px;
+  margin-bottom: 18px;
+}
+
+.categories {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 12px;
+  margin-bottom: 30px;
+}
+
+.category {
+  background: white;
+  padding: 18px 10px;
+  text-align: center;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px #0000000c;
+  font-weight: bold;
+  color: #123c69;
+}
+
+.articles {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 18px;
+}
+
+.article {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px #00000010;
+}
+
+.article h3 {
+  color: #123c69;
+  margin-bottom: 10px;
+}
+
+.article p {
+  font-size: 15px;
+}
+
+.article details {
+  margin-top: 12px;
+}
+
+.article summary {
+  color: #1473b8;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.article details p {
+  margin-top: 10px;
+}
+
+.about {
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+  margin-top: 30px;
+}
+
+footer {
+  background: #082b49;
+  color: white;
+  text-align: center;
+  padding: 25px 15px;
+  margin-top: 30px;
+}
+
+footer a {
+  color: white;
+  text-decoration: none;
+  margin: 5px 8px;
+}
+
+footer p {
+  margin-top: 10px;
+  font-size: 13px;
+}
+
+@media(max-width:600px) {
+  header h1 {
+    font-size: 25px;
+  }
+
+  .hero h2 {
+    font-size: 22px;
+  }
+
+  .section-title {
+    font-size: 21px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>STUDY SMART INDIA</h1>
+  <p>Education • Career • Knowledge • Success</p>
+  <p>शिक्षा • करियर • ज्ञान • सफलता</p>
+</header>
+
+<nav>
+  <a href="#home">Home</a>
+  <a href="#categories">Categories</a>
+  <a href="#articles">Articles</a>
+  <a href="#about">About Us</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<section class="hero" id="home">
+  <h2>Welcome to Study Smart India</h2>
+
+  <p>
+    आपका स्वागत है Study Smart India पर।
+    यहाँ students को education, career guidance,
+    scholarships और useful knowledge सरल भाषा में मिलती है।
+  </p>
+
+  <p>
+    Learn Today, Succeed Tomorrow!
+  </p>
+
+  <div class="search-box">
+    <input
+      type="text"
+      id="searchInput"
+      placeholder="Search articles / लेख खोजें..."
+      onkeyup="searchArticles()">
+  </div>
+</section>
+
+<main class="container">
+
+<section id="categories">
+  <h2 class="section-title">Our Categories / हमारी श्रेणियाँ</h2>
+
+  <div class="categories">
+    <div class="category">📚 Education</div>
+    <div class="category">💼 Career Guide</div>
+    <div class="category">🎓 Scholarship</div>
+    <div class="category">💻 Computer Knowledge</div>
+    <div class="category">🏫 College Guide</div>
+  </div>
+</section>
+
+<section id="articles">
+  <h2 class="section-title">Latest Articles / नए लेख</h2>
+
+  <div class="articles" id="articleList">
+
+    <article class="article">
+      <h3>1. How to Choose the Right Career After 12th?</h3>
+
+      <p>
+        12वीं के बाद सही career चुनना हर student के लिए
+        एक महत्वपूर्ण निर्णय होता है।
+      </p>
+
+      <details>
+        <summary>Read Full Article / पूरा लेख पढ़ें</summary>
+
+        <p>
+          Career चुनने से पहले अपनी रुचि, क्षमता और
+          भविष्य के अवसरों को समझना चाहिए।
+        </p>
+
+        <p>
+          Science students engineering, medical, research
+          और अन्य क्षेत्रों पर विचार कर सकते हैं।
+          Commerce students B.Com, BBA, accounting,
+          finance और management जैसे विकल्प देख सकते हैं।
+          Arts students humanities, law, teaching,
+          design और public administration जैसे क्षेत्रों
+          को explore कर सकते हैं।
+        </p>
+
+        <p>
+          किसी भी course में admission लेने से पहले
+          college की recognition, fees, course duration
+          और placement information की जाँच करें।
+        </p>
+
+        <p>
+          सबसे महत्वपूर्ण बात यह है कि career का चुनाव
+          केवल दूसरों के दबाव में नहीं, बल्कि अपनी
+          रुचि और जानकारी के आधार पर करें।
+        </p>
+      </details>
+    </article>
+
+    <article class="article">
+      <h3>2. What is BBA? Complete Student Guide</h3>
+
+      <p>
+        BBA यानी Bachelor of Business Administration.
+        यह business और management की undergraduate degree है।
+      </p>
+
+      <details>
+        <summary>Read Full Article / पूरा लेख पढ़ें</summary>
+
+        <p>
+          BBA course में students को management,
+          marketing, accounting, finance, business communication
+          और organizational behavior की जानकारी दी जाती है।
+        </p>
+
+        <p>
+          कई institutions में BBA की अवधि तीन वर्ष होती है,
+          जबकि कुछ universities के curriculum में चार वर्ष
+          का विकल्प भी होता है।
+        </p>
+
+        <p>
+          BBA के बाद students MBA, business development,
+          marketing, human resources और banking-related
+          career paths पर विचार कर सकते हैं।
+        </p>
+
+        <p>
+          Course की eligibility और fees university के
+          नियमों के अनुसार अलग-अलग हो सकती हैं।
+          Admission से पहले official college website देखें।
+        </p>
+      </details>
+    </article>
+
+    <article class="article">
+      <h3>3. How to Improve Your Study Habits</h3>
+
+      <p>
+        अच्छी study habits students को concepts समझने
+        और समय का सही उपयोग करने में मदद करती हैं।
+      </p>
+
+      <details>
+        <summary>Read Full Article / पूरा लेख पढ़ें</summary>
+
+        <p>
+          सबसे पहले अपने subjects के अनुसार एक realistic
+          timetable बनाएं। कठिन विषयों को उस समय पढ़ें
+          जब आपका concentration अच्छा हो।
+        </p>
+
+        <p>
+          केवल किताब पढ़ने के बजाय active recall,
+          practice questions और revision का उपयोग करें।
+        </p>
+
+        <p>
+          छोटे study sessions के बीच breaks लेने से
+          पढ़ाई को व्यवस्थित करना आसान हो सकता है।
+        </p>
+
+        <p>
+          पर्याप्त नींद, नियमित अभ्यास और distractions
+          कम करना भी अच्छी study routine का हिस्सा है।
+        </p>
+      </details>
+    </article>
+
+    <article class="article">
+      <h3>4. Scholarship Information for Students</h3>
+
+      <p>
+        Scholarships students को education expenses
+        में सहायता प्रदान कर सकती हैं।
+      </p>
+
+      <details>
+        <summary>Read Full Article / पूरा लेख पढ़ें</summary>
+
+        <p>
+          Scholarship के प्रकार में merit-based,
+          need-based और category-specific schemes शामिल
+          हो सकती हैं।
+        </p>
+
+        <p>
+          Students को scholarship की eligibility,
+          application dates, required documents और
+          renewal conditions ध्यान से पढ़नी चाहिए।
+        </p>
+
+        <p>
+          भारत में National Scholarship Portal जैसे
+          official platforms पर कई योजनाओं की जानकारी
+          उपलब्ध होती है।
+        </p>
+
+        <p>
+          Scholarship मिलने की guarantee किसी website
+          या व्यक्ति द्वारा नहीं दी जा सकती।
+          आवेदन से पहले official notification की जाँच करें।
+        </p>
+      </details>
+    </article>
+
+    <article class="article">
+      <h3>5. Basic Computer Knowledge for Beginners</h3>
+
+      <p>
+        Computer knowledge आज education और कई jobs
+        के लिए उपयोगी skill है।
+      </p>
+
+      <details>
+        <summary>Read Full Article / पूरा लेख पढ़ें</summary>
+
+        <p>
+          Computer एक electronic device है जो data को
+          process करके useful information देता है।
+        </p>
+
+        <p>
+          इसके मुख्य components में CPU, monitor,
+          keyboard, mouse और storage शामिल होते हैं।
+        </p>
+
+        <p>
+          Beginners को file management, typing,
+          internet browsing, email और office software
+          की basic जानकारी सीखनी चाहिए।
+        </p>
+
+        <p>
+          नियमित practical exercises से computer skills
+          को बेहतर बनाया जा सकता है।
+        </p>
+      </details>
+    </article>
+
+  </div>
+</section>
+
+<section id="about" class="about">
+  <h2 class="section-title">About Study Smart India</h2>
+
+  <p>
+    Study Smart India एक educational information
+    website है जिसका उद्देश्य students को शिक्षा,
+    career planning और knowledge से संबंधित
+    उपयोगी जानकारी उपलब्ध कराना है।
+  </p>
+
+  <p>
+    हम सरल Hindi और English में educational content
+    प्रस्तुत करने का प्रयास करते हैं।
+  </p>
+</section>
+
+<section id="contact" class="about">
+  <h2 class="section-title">Contact Us</h2>
+
+  <p>
+    For educational queries, suggestions or feedback,
+    contact us by email.
+  </p>
+
+  <p>
+    Email: studysmartindia.contact@gmail.com
+  </p>
+
+  <p>
+    Note: ऊपर दिया email placeholder है।
+    अपना वास्तविक email address यहाँ डालें।
+  </p>
+</section>
+
+</main>
+
+<footer>
+  <div>
+    <a href="#home">Home</a>
+    <a href="#about">About Us</a>
+    <a href="#contact">Contact Us</a>
+  </div>
+
+  <p>
+    © 2026 Study Smart India. All Rights Reserved.
+  </p>
+
+  <p>
+    Education for Everyone.
+  </p>
+</footer>
+
+<script>
+function searchArticles() {
+  let input = document.getElementById("searchInput");
+  let filter = input.value.toLowerCase();
+
+  let articles = document.querySelectorAll(".article");
+
+  articles.forEach(function(article) {
+    let text = article.innerText.toLowerCase();
+
+    if (text.includes(filter)) {
+      article.style.display = "";
+    } else {
+      article.style.display = "none";
+    }
+  });
+}
+</script>
+
+</body>
+</html>
